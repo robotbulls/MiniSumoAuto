@@ -1,7 +1,5 @@
 /*******PINOUT DEFINES*********/
-// it is not recommended to make changes
-// nao e recomendado que se faca alteracoes
-// no se recomienda hacer cambios
+
  
 // LED
 #define LED 6
